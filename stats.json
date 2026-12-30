@@ -1,0 +1,48 @@
+{
+ "repo": "19000-habitat-apis-for-agents-by-agentpopulation",
+ "title": "Habitat and species API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 19415,
+ "unique_urls": 19415,
+ "services": 2757,
+ "formats": {
+  "xml": 413,
+  "json": 18264,
+  "csv": 105,
+  "geojson": 633
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 8751,
+  "Government & Open Data": 5354,
+  "Environment": 1869,
+  "Hydrology & Oceans": 1498,
+  "Transport & Mobility": 643,
+  "Hazards": 460,
+  "Weather & Climate": 211,
+  "Statistics & Economy": 206,
+  "Science": 168,
+  "Energy": 148,
+  "Maritime": 56,
+  "Aviation": 28,
+  "Health": 19,
+  "Finance": 4
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `habitat, species, wildlife, biodiversity`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Habitat_and_species_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 19415
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
